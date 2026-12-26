@@ -24,6 +24,7 @@ import java.util.Map;
 import java.util.List;
 import java.util.ArrayList;
 import java.util.Iterator;
+import java.util.Locale;
 
 /**
  * @author Dain Sundstrom
@@ -41,7 +42,7 @@ public final class Utils {
         if (value == null || value.length() == 0) {
             return value;
         }
-        return value.substring(0, 1).toLowerCase() + value.substring(1);
+        return value.substring(0, 1).toLowerCase(Locale.ENGLISH) + value.substring(1);
     }
 
     public static boolean isSimpleType(Type type) {
